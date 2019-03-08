@@ -1,4 +1,4 @@
-simple network "shell" extension for wlan/ethernet
+Simple network "shell" extension for wlan/ethernet
 
 example used in /eth/network/interfaces:
  auto eth0
